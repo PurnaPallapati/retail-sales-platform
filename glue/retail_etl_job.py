@@ -29,7 +29,7 @@ df = df.withColumn("quantity", col("quantity").cast("int")) \
        .withColumn("price", col("price").cast("double")) \
        .withColumn("revenue", col("revenue").cast("double"))
 
-# FACT TABLE (STAR SCHEMA)
+# Fact table in Star Schema
 fact_df = df.select(
     "order_id",
     "order_date",
@@ -42,7 +42,7 @@ fact_df = df.select(
     "month"
 )
 
-# Write to S3 (Gold Layer)
+# Write to S3 gold layer in Parquet format
 fact_df.write.mode("overwrite").parquet(GOLD_PATH)
 
 print("ETL Job Completed Successfully")
