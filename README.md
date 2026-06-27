@@ -72,17 +72,6 @@ S3 (Raw Data)
 
 ---
 
-## 🎥 Project Demo
-
-5–10 min walkthrough explaining:
-- Data ingestion
-- ETL process
-- Redshift loading
-- SQL analytics
-- Export process
-
----
-
 ## 🚀 Author
 
 Purna Chandra Raju Pallapati  
